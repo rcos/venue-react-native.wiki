@@ -1,9 +1,12 @@
 # Setting up Venue on Android
 
 ### Prerequisites  
-* Node 6 - tip install nvm with `sudo apt-get install nvm` then run `nvm use 6`  
-* react-native-cli - use  `npm install -g react-native-cli`  
-* adb - use `sudo apt-get install adb`  
+* Node 6 
+  * to install, run `sudo apt-get install nvm` then run `nvm use 6`  
+* react-native-cli 
+  * to install, run `npm install -g react-native-cli`  
+* adb
+  * to install, run `sudo apt-get install adb`  
 * [Android SDK](https://developer.android.com/studio/index.html)
 
 ### Build & development
