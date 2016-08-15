@@ -8,6 +8,12 @@
 * [Android SDK](https://developer.android.com/studio/index.html)
 
 ### Build & development
+Clone the repoository
+`  `  
+
+Install Dependencies  
+`npm install`  
+
 Make sure that you are using node 6  
 `nvm use 6`  
 
