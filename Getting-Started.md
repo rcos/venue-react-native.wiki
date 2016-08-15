@@ -2,7 +2,7 @@
 
 ### Prerequisites  
 * Node 6 
-  * to install, run `sudo apt-get install nvm` then run `nvm use 6`  
+  * Tip- install [nvm (Node Version Manager)](https://github.com/creationix/nvm/blob/master/README.markdown) then run `nvm use 6`  
 * react-native-cli 
   * to install, run `npm install -g react-native-cli`  
 * adb
