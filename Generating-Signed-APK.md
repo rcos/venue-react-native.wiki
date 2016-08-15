@@ -1,4 +1,4 @@
-Please read through the [React Native Generating Signed APK Documentation](https://facebook.github.io/react-native/docs/signed-apk-android.html) for instruction and documentation on generating a signed APK. Below is a truncated list of commands needed to generating a signed APK.
+Please read through the [React Native Generating Signed APK Documentation](https://facebook.github.io/react-native/docs/signed-apk-android.html) for instructions and documentation on generating a signed APK. Below is a truncated list of commands needed to generate a signed APK.
 
 ### Overview of Commands
 
