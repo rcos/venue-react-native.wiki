@@ -8,8 +8,11 @@
 * [Android SDK](https://developer.android.com/studio/index.html)
 
 ### Build & development
-Clone the repoository
-`  `  
+Clone the repository
+`git clone https://github.com/rcos/venue-react-native.git`  
+
+Move into the directory
+`cd venue-react-native`  
 
 Install Dependencies  
 `npm install`  
